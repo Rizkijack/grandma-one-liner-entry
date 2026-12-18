@@ -1,0 +1,7 @@
+# never commit keys or local state
+makefun-keypair.json
+*.keypair.json
+credentials
+.env
+node_modules/
+output/
